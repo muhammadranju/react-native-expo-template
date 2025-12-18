@@ -1,50 +1,147 @@
-# Welcome to your Expo app 👋
+# 🚀 React Native Expo Template
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**A ready-to-use starter template for building Expo + React Native apps with Expo Router, NativeWind (Tailwind), and modern navigation.**
 
-## Get started
+This template gives you a solid foundation for mobile app development using the latest Expo tools and best practices.
 
-1. Install dependencies
+---
+
+## 📦 Features
+
+- 🧠 **Expo Router** – File-based routing powered by Expo.
+- 🎨 **NativeWind (Tailwind CSS)** – Utility-first styling for React Native.
+- 📱 **React Navigation tabs & navigation utilities** – Built-in bottom tab navigation starter.
+- 📌 Core Expo SDK modules included.
+- 🧪 TypeScript ready.
+- 🛠️ Preconfigured linting + tooling.
+
+---
+
+## 📁 Project Structure
+
+```
+/app                   # Main application code (routes/screens)
+/assets                # Images, fonts, and other assets
+/components           # Reusable UI components
+/constants            # Shared constants (colors, sizes, etc.)
+/hooks                # Custom hooks
+/scripts              # Utility scripts (e.g., reset project)
+package.json          # Dependencies & scripts
+tailwind.config.js    # Tailwind config
+tsconfig.json         # TypeScript config
+```
+
+---
+
+## 🚀 Getting Started
+
+### Requirements
+
+Make sure you have the following installed:
+
+- Node.js (v16+, recommended)
+- npm or yarn
+- Expo CLI (`npm install -g expo-cli`)
+
+---
+
+### 📦 Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/muhammadranju/react-native-expo-template.git
+   cd react-native-expo-template
+   ```
+
+2. Install dependencies:
 
    ```bash
    npm install
+   # or
+   yarn
    ```
 
-2. Start the app
+3. Start the development server:
 
    ```bash
-   npx expo start
+   npm run start
    ```
 
-In the output, you'll find options to open the app in a
+   You can then run the app on:
+   - 📱 iOS Simulator: `npm run ios`
+   - 🤖 Android Emulator: `npm run android`
+   - 🌐 Web: `npm run web`
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 📜 Available Scripts
 
-## Get a fresh project
+| Script                  | Description                         |     |
+| ----------------------- | ----------------------------------- | --- |
+| `npm run start`         | Starts Expo development server.     |     |
+| `npm run android`       | Opens app in Android emulator.      |     |
+| `npm run ios`           | Opens app in iOS simulator.         |     |
+| `npm run web`           | Launches web version.               |     |
+| `npm run lint`          | Lints project with Expo/Eslint.     |     |
+| `npm run reset-project` | Resets starter code to a blank app. |     |
 
-When you're ready, run:
+---
 
-```bash
-npm run reset-project
+## 📦 Key Dependencies
+
+### **Core App Dependencies**
+
+- `expo` – Expo SDK core.
+- `expo-router` – Routing framework.
+- `nativewind` – Tailwind CSS for React Native.
+- `@react-navigation/*` – Navigation utilities.
+- `@expo/vector-icons` – Icon support.
+- `react-native-reanimated`, `react-native-gesture-handler`, `react-native-safe-area-context`, `react-native-screens` – Required support libraries for navigation & animations.
+
+### **Dev Dependencies**
+
+- `typescript` – Static type checking.
+- `eslint`, `eslint-config-expo` – Code quality.
+- `tailwindcss`, `prettier-plugin-tailwindcss` – Tailwind & formatting.
+
+---
+
+## 🎨 Styling
+
+This template uses **NativeWind** and Tailwind CSS utilities — meaning you style React Native components with `className` props similar to web Tailwind.
+
+Example:
+
+```tsx
+<View className="flex-1 items-center justify-center bg-white">
+  <Text className="text-lg font-bold">Welcome!</Text>
+</View>
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## 🧠 TypeScript Support
 
-To learn more about developing your project with Expo, look at the following resources:
+TypeScript is configured out of the box — no additional setup required. Just write `.tsx` files and enjoy type safety.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+---
 
-## Join the community
+## 📚 Resources
 
-Join our community of developers creating universal apps.
+- 📘 **Expo Docs** – [https://docs.expo.dev](https://docs.expo.dev)
+- 🚀 **Expo Router** – [https://expo.github.io/router](https://expo.github.io/router)
+- 🎨 **NativeWind** – [https://www.nativewind.dev](https://www.nativewind.dev)
+- 🧑‍💻 **React Navigation** – [https://reactnavigation.org](https://reactnavigation.org)
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+---
+
+## ❤️ Contributing
+
+Contributions are welcome! Open issues and pull requests are encouraged to improve the template.
+
+---
+
+## 📄 License
+
+This template uses the **MIT License** (inherited from Expo’s starter template). ([github.com][2])
